@@ -1,4 +1,4 @@
-# Rerisson Moura — Senior Data Analyst
+# Rerisson Moura - Senior Data Analyst
 
 > 8+ years turning raw data into business decisions | Power BI · Python · SQL · Airflow · dbt · BigQuery · Snowflake
 
@@ -43,5 +43,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rerisson%20Moura-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/rerissonmoura)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rerissonmoura.com.br-black?style=flat&logo=vercel)](https://www.rerissonmoura.com.br)
 
-> 🟢 **Open to remote opportunities** — Senior Data Analyst · BI Developer · Analytics Engineer  
-> Compensation preference: USD or CAD
+> 🟢 **Open to remote opportunities** - Senior Data Analyst · BI Developer · Analytics Engineer  
+> Compensation preference: USD or BRL
